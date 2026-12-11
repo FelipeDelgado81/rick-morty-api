@@ -26,4 +26,4 @@ Complete esta tabla antes de comenzar:
 | Integrante | Usuario GitHub | Desafíos |
 |------------|----------------|----------|
 |            |                | 1 y 3    |
-| Integrante B | AlonsoRom    | 2 y 4: `GET /characters/species-dominance/{species}` y `GET /episodes/season/{season}` |
+|            |                | 2 y 4    |
